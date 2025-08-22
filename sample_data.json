@@ -1,0 +1,296 @@
+{
+  "destinations": [
+    {
+      "name": "Paris",
+      "country": "France",
+      "region": "Europe",
+      "best_seasons": [
+        "Spring",
+        "Fall"
+      ],
+      "tags": [
+        "romantic",
+        "art",
+        "history",
+        "food",
+        "museum"
+      ],
+      "avg_daily_budget_usd": [
+        120,
+        220
+      ],
+      "currency": "EUR",
+      "attractions": [
+        {
+          "name": "Eiffel Tower",
+          "type": "landmark",
+          "duration_hours": 2.5
+        },
+        {
+          "name": "Louvre Museum",
+          "type": "museum",
+          "duration_hours": 4
+        },
+        {
+          "name": "Montmartre & Sacr\u00e9-C\u0153ur",
+          "type": "neighborhood",
+          "duration_hours": 3
+        },
+        {
+          "name": "Seine River Cruise",
+          "type": "experience",
+          "duration_hours": 1.5
+        },
+        {
+          "name": "Notre-Dame area",
+          "type": "landmark",
+          "duration_hours": 2
+        }
+      ],
+      "foods": [
+        "croissant",
+        "macaron",
+        "steak frites",
+        "cr\u00e8me br\u00fbl\u00e9e"
+      ],
+      "airports": [
+        "CDG",
+        "ORY"
+      ],
+      "nearby_daytrips": [
+        "Versailles",
+        "Giverny"
+      ]
+    },
+    {
+      "name": "Tokyo",
+      "country": "Japan",
+      "region": "Asia",
+      "best_seasons": [
+        "Spring",
+        "Fall"
+      ],
+      "tags": [
+        "technology",
+        "food",
+        "culture",
+        "shopping",
+        "temple"
+      ],
+      "avg_daily_budget_usd": [
+        90,
+        180
+      ],
+      "currency": "JPY",
+      "attractions": [
+        {
+          "name": "Senso-ji (Asakusa)",
+          "type": "temple",
+          "duration_hours": 2
+        },
+        {
+          "name": "Shibuya Crossing & Hachiko",
+          "type": "neighborhood",
+          "duration_hours": 2
+        },
+        {
+          "name": "Meiji Shrine",
+          "type": "shrine",
+          "duration_hours": 1.5
+        },
+        {
+          "name": "Akihabara",
+          "type": "shopping",
+          "duration_hours": 3
+        },
+        {
+          "name": "Tsukiji Outer Market",
+          "type": "food",
+          "duration_hours": 2
+        }
+      ],
+      "foods": [
+        "ramen",
+        "sushi",
+        "okonomiyaki",
+        "tempura"
+      ],
+      "airports": [
+        "HND",
+        "NRT"
+      ],
+      "nearby_daytrips": [
+        "Nikko",
+        "Kamakura",
+        "Hakone"
+      ]
+    },
+    {
+      "name": "Goa",
+      "country": "India",
+      "region": "Asia",
+      "best_seasons": [
+        "Winter"
+      ],
+      "tags": [
+        "beach",
+        "nightlife",
+        "relaxation",
+        "water sports"
+      ],
+      "avg_daily_budget_usd": [
+        40,
+        100
+      ],
+      "currency": "INR",
+      "attractions": [
+        {
+          "name": "Calangute Beach",
+          "type": "beach",
+          "duration_hours": 3
+        },
+        {
+          "name": "Basilica of Bom Jesus",
+          "type": "church",
+          "duration_hours": 1.5
+        },
+        {
+          "name": "Anjuna Flea Market",
+          "type": "shopping",
+          "duration_hours": 2
+        },
+        {
+          "name": "Dudhsagar Falls",
+          "type": "nature",
+          "duration_hours": 6
+        }
+      ],
+      "foods": [
+        "fish curry rice",
+        "bebinca",
+        "prawn balch\u00e3o"
+      ],
+      "airports": [
+        "GOI"
+      ],
+      "nearby_daytrips": [
+        "Old Goa",
+        "Palolem"
+      ]
+    },
+    {
+      "name": "Jaipur",
+      "country": "India",
+      "region": "Asia",
+      "best_seasons": [
+        "Winter"
+      ],
+      "tags": [
+        "history",
+        "architecture",
+        "palaces",
+        "culture",
+        "fort"
+      ],
+      "avg_daily_budget_usd": [
+        30,
+        80
+      ],
+      "currency": "INR",
+      "attractions": [
+        {
+          "name": "Amber Fort",
+          "type": "fort",
+          "duration_hours": 3
+        },
+        {
+          "name": "City Palace",
+          "type": "palace",
+          "duration_hours": 2
+        },
+        {
+          "name": "Hawa Mahal",
+          "type": "landmark",
+          "duration_hours": 1
+        },
+        {
+          "name": "Jantar Mantar",
+          "type": "observatory",
+          "duration_hours": 1.5
+        },
+        {
+          "name": "Johari Bazaar",
+          "type": "market",
+          "duration_hours": 2
+        }
+      ],
+      "foods": [
+        "dal baati churma",
+        "laal maas",
+        "ghewar"
+      ],
+      "airports": [
+        "JAI"
+      ],
+      "nearby_daytrips": [
+        "Nahargarh Fort",
+        "Jaigarh Fort"
+      ]
+    },
+    {
+      "name": "Bali",
+      "country": "Indonesia",
+      "region": "Asia",
+      "best_seasons": [
+        "Spring",
+        "Summer"
+      ],
+      "tags": [
+        "beach",
+        "culture",
+        "nature",
+        "relaxation",
+        "temple"
+      ],
+      "avg_daily_budget_usd": [
+        50,
+        120
+      ],
+      "currency": "IDR",
+      "attractions": [
+        {
+          "name": "Ubud Monkey Forest",
+          "type": "nature",
+          "duration_hours": 2
+        },
+        {
+          "name": "Tegallalang Rice Terraces",
+          "type": "nature",
+          "duration_hours": 2
+        },
+        {
+          "name": "Tanah Lot Temple",
+          "type": "temple",
+          "duration_hours": 2
+        },
+        {
+          "name": "Seminyak Beach",
+          "type": "beach",
+          "duration_hours": 3
+        }
+      ],
+      "foods": [
+        "nasi goreng",
+        "babi guling",
+        "satay"
+      ],
+      "airports": [
+        "DPS"
+      ],
+      "nearby_daytrips": [
+        "Nusa Penida",
+        "Uluwatu"
+      ]
+    }
+  ]
+}
